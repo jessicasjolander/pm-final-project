@@ -1,31 +1,19 @@
-# Problem Hook & Value Proposition (Module 1)
+# Problem Hook & Value Proposition, Module 1
 
-## Responses
-- **Chosen path, which scenario are you committing to? (StreamLine or RouteLogic, or your own):** RouteLogic
-- **Strategic crisis, based on the brief, if the company does nothing for 12 months, what happens to its market position?:** The market position will weaken over the 12 months and the company will loose its relevance. Revenue growth stalls.
-- **Moment of misery, what is the user likely doing outside the product (Google, spreadsheets, a competitor) because your tool isn’t serving them?:** The user is likely going to a competitor having a tool that can serve them.
-- **Problem hook, summarize the business risk and user pain into one urgent sentence.:** We must address the gap between customer expectation and service delivery to avoid customer churn and declining market position.
-- **Value proposition, based on the proposed initiative (Spotlight or Velocity), what is the new value and why is it urgent to launch now?:** Create a proactive, data-driven logistics experience that gives customers greater visibility, control, and confidence across their supply chain. We must launch now to stay ahead of rising customer expectations and prevent competitors from capturing the value of innovation first.
+- **Scenario:** RouteLogic Velocity (B2B)
 
-## Cold-read your own hook
-- **Is the business risk high enough to justify a new initiative, a high-stakes threat, or a minor inconvenience?:** The objective is not merely to fix a pain point, but to protect revenue, retain customers, and preserve competitive advantage while creating new customer value.
-- **Is the moment of misery a systemic problem or just an edge case?:** The objective is not merely to fix a pain point, but to protect revenue, retain customers, and preserve competitive advantage while creating new customer value, so I would say it is a systemic problem.
-- **Does the value proposition actually remove the obstacle you identified, or is it a generic feature?:** Not yet. The value proposition is still somewhat solution-agnostic. It explains the business outcome but doesn't explicitly show how it removes the obstacle.
-file here. Commit it either way.
-> It becomes the **Problem, Value & Hypothesis** slide of your Module 6 final deck. (Your Module 1 · Lab 1 discovery map lands in `strategic-map.md`.)
-> If we do nothing for 12 months, the company will…
-> The user is currently forced to…
-> We must solve [business risk] by addressing [user pain]…
-> For **[who]**, we will **[value]** because **[urgent why]**.
+## Strategic crisis
+RoutLogic will lose meaningful competitive position and it risks moving from market leader in logistics operations software to legacy enterprise platform with strong administration capabilities. It won't lose because it's less powerful. It will lose because it's less usable. Competitors become the preferred choice for dispatchers and fleet coordinators.
+Existing customers begin running critical operations outside RouteLogic. Renewals become harder and expansion slows. Market perception shifts from "best platform" to "admin platform."
 
-## Responses
-- **Chosen path (StreamLine, RouteLogic or your own):** _(not filled in)_
-- **Strategic crisis: if the company does nothing for 12 months, what happens to its market position?:** _(not filled in)_
-- **Moment of misery: what is the user doing outside the product because it is not serving them?:** _(not filled in)_
-- **Problem hook: the business risk and user pain in one urgent sentence:** _(not filled in)_
-- **Value proposition: the new value of your initiative, and why it is urgent to launch now:** _(not filled in)_
+## Moment of misery
+The user is currently forced to leave RouteLogic to get their job done, using RouteLogic only to record decisions after they've already been made elsewhere.
 
-## Cold-read your own hook
-- **Is the business risk high enough to justify a new initiative?:** _(not filled in)_
-- **Is the moment of misery a systemic problem or an edge case?:** _(not filled in)_
-- **Does the value proposition remove the obstacle you identified?:** _(not filled in)_
+## Problem hook
+We must solve the risk of losing operational market leadership by addressing dispatchers’ need to act in seconds, not switch between tools to get work done.
+
+## Value proposition
+For our enterprise customers, we will re-establish RouteLogic as the system operators rely on every minute of the day because our greatest competitive risk is not missing features, but becoming too complex to be the operational platform customers choose to run their business.
+
+## Cold-read self-review
+The strongest part is: "growing frontline friction is driving users toward simpler competitors". The weakest part is: "Putting long-term customer retention and market leadership at risk." It's true but perhaps feel a bit abstract and distant. This is how I would sharpen it: For enterprise logistics customers, we will make RouteLogic the fastest path from operational issue to action while preserving its enterprise capabilities, because frontline teams are increasingly leaving RouteLogic to get work done elsewhere, and once a competitor becomes the operational system of record, retaining the customer becomes significantly harder.
