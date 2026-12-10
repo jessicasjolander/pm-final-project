@@ -1,24 +1,74 @@
-# Roadmap, PRD & Prototype (Module 4)
-
-> **Module 4 · ★ Deliverable 4.** Repo file `04-roadmap/roadmap-prd-prototype.md`, part of your submission.
-> Do the lab in the **Module 4 · Lab 1 Guide** (linked from the Module 4 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
-> It becomes the **Roadmap, PRD & Prototype** slide of your Module 6 final deck. (Your Module 4 · Lab 2 PRD sprint lands in `prd-and-prototype.md`.)
-
-## Your strategic anchors
-- **Persona (Module 2): who are you solving for?:** _(not filled in)_
-- **Primary success metric (Module 3): your leading indicator:** _(not filled in)_
-- **Moment of misery (Module 2): the specific friction blocking the goal:** _(not filled in)_
-- **Guardrail metric (Module 3): what must not drop or break:** _(not filled in)_
-
-## Scan the backlog & set a human baseline
-- **Your instinctive "quick wins" before touching the AI (2 to 3 feature IDs and why):** _(not filled in)_
-
-## Audit, override & decide
-- **Where you overrode the AI (feature, old and new score, why):** _(not filled in)_
-- **Did the AI over-value a Sales or Engineering request your Module 2 interviews do not support?:** _(not filled in)_
-- **Did it underweight something your Module 3 cohort or funnel data strongly supports?:** _(not filled in)_
-
-## Generate your interactive roadmap
-- **Your "Now" lane: the 2 to 3 quick wins you will build first:** _(not filled in)_
-- **What you cut, and the "no" you are protecting the scope from:** _(not filled in)_
-- **Prototype or roadmap screenshot link:** _(not filled in)_
+[routelogic_velocity_roadmap.html](https://github.com/user-attachments/files/36168558/routelogic_velocity_roadmap.html)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
+<title>RouteLogic Velocity — Product Roadmap</title>
+<style>
+:root{--ink:#101828;--muted:#667085;--line:#e5eaf1;--bg:#f4f7fb;--navy:#101c32;--teal:#0f9d91;--teal-dark:#08786f;--amber:#f2a23a;--red:#d95f65;--violet:#7765d8;--shadow:0 10px 30px rgba(16,24,40,.07)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.5}button{font:inherit}.shell{max-width:1440px;margin:auto;padding:32px 30px 56px}.topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:28px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:-.03em}.brandmark{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,#17b7a8,#08786f);display:grid;place-items:center;color:#fff;font-size:21px;box-shadow:0 8px 20px #0f9d9133}.brand small{display:block;font-size:11px;color:#748094;letter-spacing:.13em;text-transform:uppercase;font-weight:700}.team-pill{padding:9px 13px;border:1px solid var(--line);border-radius:999px;background:#fff;color:#475467;font-size:13px;font-weight:650}.hero{background:linear-gradient(120deg,#101c32,#172e4a 70%,#176b69);border-radius:25px;padding:34px 36px;color:#fff;position:relative;overflow:hidden;box-shadow:var(--shadow)}.hero:after{content:"";position:absolute;width:350px;height:350px;border:1px solid #ffffff16;border-radius:50%;right:-95px;top:-200px;box-shadow:0 0 0 38px #ffffff08,0 0 0 78px #ffffff06}.eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#81e0d5;font-weight:800}.hero h1{font-size:clamp(29px,4vw,43px);line-height:1.1;letter-spacing:-.045em;margin:10px 0 12px;max-width:750px}.hero p{color:#d3dce8;max-width:740px;margin:0;font-size:15px}.hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:23px}.hero-meta span{font-size:12px;color:#e9f3f5;border:1px solid #ffffff2b;background:#ffffff0d;padding:7px 11px;border-radius:999px}.metric-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0 25px}.metric{background:#fff;border:1px solid var(--line);border-radius:16px;padding:15px 18px;display:flex;gap:12px;align-items:center}.metric-icon{width:37px;height:37px;border-radius:12px;background:#e7f7f5;color:var(--teal-dark);display:grid;place-items:center;font-weight:900}.metric strong{display:block;font-size:13px}.metric span{font-size:12px;color:var(--muted)}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:24px 0 13px}.toolbar h2{font-size:18px;letter-spacing:-.02em;margin:0}.controls{display:flex;gap:8px;flex-wrap:wrap}.control{border:1px solid var(--line);border-radius:10px;padding:8px 11px;background:#fff;color:#475467;font-size:12px;font-weight:700;cursor:pointer;transition:.18s}.control:hover,.control[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}.roadmap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}.lane{background:#edf1f6;border:1px solid #e3e8ef;border-radius:19px;padding:13px;min-height:330px;transition:.2s}.lane-head{display:flex;justify-content:space-between;align-items:center;padding:8px 6px 14px}.lane-title{display:flex;align-items:center;gap:10px}.lane-dot{width:10px;height:10px;border-radius:50%;background:var(--teal)}.lane.next .lane-dot{background:var(--amber)}.lane.later .lane-dot{background:var(--violet)}.lane h3{margin:0;font-size:13px;letter-spacing:.12em}.lane-sub{display:block;color:#7b8798;font-size:11px;margin-top:2px}.count{font-size:11px;background:#fff;border:1px solid #e1e6ed;padding:4px 8px;border-radius:999px;color:#667085;font-weight:700}.cards{display:grid;gap:10px}.card{background:#fff;border:1px solid #e5eaf0;border-radius:15px;padding:16px;box-shadow:0 3px 12px #10203a08;transition:transform .18s,box-shadow .18s,border-color .18s;cursor:pointer;outline:none}.card:hover,.card:focus-visible{transform:translateY(-2px);box-shadow:0 12px 24px #10203a12;border-color:#b9dcd8}.card.expanded{border-color:#83cfc6;box-shadow:0 8px 22px #0f9d9118}.card-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}.feature-name{font-size:15px;line-height:1.3;font-weight:780;letter-spacing:-.02em}.feature-id{font-size:10px;color:#8a94a4;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:5px}.badge{white-space:nowrap;font-size:10px;line-height:1;font-weight:800;padding:7px 9px;border-radius:999px}.badge.quick{background:#dcf6e9;color:#117548}.badge.major{background:#e8e6ff;color:#5744bd}.badge.fill{background:#e6f0ff;color:#2b5eaa}.badge.sinker{background:#ffe8e8;color:#a33b42}.rationale{font-size:12.5px;color:#5f6b7a;margin:12px 0 0}.detail{display:none;margin-top:13px;padding-top:12px;border-top:1px solid #edf0f4;color:#475467;font-size:12px}.expanded .detail{display:block}.priority{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:#08786f}.priority:before{content:"";width:6px;height:6px;border-radius:50%;background:#10a394}.lane.next .priority{color:#a16612}.lane.next .priority:before{background:#edaa48}.lane.later .priority{color:#6554b9}.lane.later .priority:before{background:#8878df}.cut-section{margin-top:32px;border:1px solid #efd9da;background:#fff9f9;border-radius:20px;padding:20px}.cut-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}.cut-title{display:flex;align-items:center;gap:10px}.cut-icon{width:34px;height:34px;border-radius:11px;background:#ffe8e8;color:#b5474e;display:grid;place-items:center;font-weight:900}.cut-head h2{font-size:17px;margin:0}.cut-head p{font-size:12px;color:#7b6c6d;margin:2px 0 0}.cut-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.cut-card{background:#fff;border:1px solid #f0e3e3;border-radius:13px;padding:14px}.cut-card .feature-name{font-size:13px}.cut-card .rationale{font-size:12px;margin-top:8px}.cut-label{font-size:10px;color:#aa6267;font-weight:800;letter-spacing:.11em;text-transform:uppercase}.footer{display:flex;justify-content:space-between;gap:12px;align-items:center;color:#8390a0;font-size:11px;margin-top:24px;border-top:1px solid #e2e8f0;padding-top:16px}.empty{color:#8a94a4;font-size:12px;padding:20px 12px;text-align:center;display:none}.lane.filtered-empty .empty{display:block}.lane.filtered-empty .cards{display:none}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:900px){.roadmap{grid-template-columns:1fr}.lane{min-height:0}.cut-grid{grid-template-columns:1fr 1fr}.metric-strip{grid-template-columns:1fr}.shell{padding:22px 16px 40px}}
+@media(max-width:560px){.topbar{align-items:flex-start;flex-direction:column}.hero{padding:25px 21px}.cut-grid{grid-template-columns:1fr}.toolbar{align-items:flex-start;flex-direction:column}.footer{align-items:flex-start;flex-direction:column}.team-pill{font-size:12px}}
+@media print{body{background:#fff}.shell{max-width:none;padding:12px}.hero{print-color-adjust:exact;-webkit-print-color-adjust:exact}.roadmap{grid-template-columns:repeat(3,1fr)}.lane{break-inside:avoid}.controls{display:none}.card{box-shadow:none}.detail{display:block}.cut-section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main class="shell">
+<header class="topbar">
+  <div class="brand"><div class="brandmark" aria-hidden="true">↗</div><div>RouteLogic Velocity<small>Product roadmap</small></div></div>
+  <div class="team-pill">Team · 2 engineers&nbsp; + &nbsp;1 designer&nbsp; + &nbsp;1 CS lead</div>
+</header>
+<section class="hero">
+  <div class="eyebrow">Focused roadmap · operational trust</div>
+  <h1>Make every route change count.</h1>
+  <p>Prioritize the work that helps Fleet Dispatchers know a driver received an urgent route change—without leaving RouteLogic to chase confirmation.</p>
+  <div class="hero-meta"><span>Primary metric: acknowledged in RouteLogic within 1 minute</span><span>Guardrail: enterprise renewal rate</span><span>Protect: Manager Reporting CSAT 4.5/5</span></div>
+</section>
+<section class="metric-strip" aria-label="Roadmap timing">
+  <div class="metric"><div class="metric-icon">01</div><div><strong>NOW · Pilot</strong><span>4 weeks · 3 accounts</span></div></div>
+  <div class="metric"><div class="metric-icon" style="background:#fff3df;color:#a16612">02</div><div><strong>NEXT · GA Release</strong><span>Weeks 5–8</span></div></div>
+  <div class="metric"><div class="metric-icon" style="background:#eeeaff;color:#6554b9">03</div><div><strong>LATER · Backlog</strong><span>Revisit after pilot learning</span></div></div>
+</section>
+<div class="toolbar"><h2>Initiative roadmap</h2><div class="controls" role="group" aria-label="Filter roadmap cards"><button class="control" data-filter="all" aria-pressed="true">All items</button><button class="control" data-filter="now" aria-pressed="false">Now</button><button class="control" data-filter="next" aria-pressed="false">Next</button><button class="control" data-filter="later" aria-pressed="false">Later</button></div></div>
+<section class="roadmap" aria-label="Roadmap lanes">
+  <div class="lane now" data-lane="now"><div class="lane-head"><div class="lane-title"><span class="lane-dot"></span><div><h3>NOW</h3><span class="lane-sub">Pilot · 4 weeks · 3 accounts</span></div></div><span class="count">1 feature</span></div><div class="cards">
+    <article class="card" tabindex="0" role="button" aria-expanded="false"><div class="card-top"><div><div class="feature-id">B6 · Driver experience</div><div class="feature-name">Driver Alert Notifications</div></div><span class="badge quick">Quick Win</span></div><p class="rationale">A route-change push alert with a simple in-app acknowledgment directly helps dispatchers confirm receipt within one minute, reducing WhatsApp and phone follow-ups.</p><div class="priority">Pilot priority</div><div class="detail"><strong>Success signal:</strong> Share of route changes acknowledged in RouteLogic within 1 minute without manual follow-up, alongside median acknowledgment time.</div></article>
+  </div><div class="empty">No cards match this filter.</div></div>
+  <div class="lane next" data-lane="next"><div class="lane-head"><div class="lane-title"><span class="lane-dot"></span><div><h3>NEXT</h3><span class="lane-sub">GA Release · Weeks 5–8</span></div></div><span class="count">1 feature</span></div><div class="cards">
+    <article class="card" tabindex="0" role="button" aria-expanded="false"><div class="card-top"><div><div class="feature-id">B1 · Coordinator workflow</div><div class="feature-name">One-Click Compliance Checklist</div></div><span class="badge major">Major Project</span></div><p class="rationale">Reduces compliance friction, but doesn’t move route-change acknowledgment.</p><div class="priority">After pilot</div><div class="detail"><strong>Focus:</strong> Collapse the 14.6-minute compliance step into a smart, pre-filled form.</div></article>
+  </div><div class="empty">No cards match this filter.</div></div>
+  <div class="lane later" data-lane="later"><div class="lane-head"><div class="lane-title"><span class="lane-dot"></span><div><h3>LATER</h3><span class="lane-sub">Backlog · Reassess with evidence</span></div></div><span class="count">5 features</span></div><div class="cards">
+    <article class="card" tabindex="0" role="button" aria-expanded="false"><div class="card-top"><div><div class="feature-id">B3 · Coordinator workflow</div><div class="feature-name">Shift Handoff Wizard</div></div><span class="badge fill">Fill-In</span></div><p class="rationale">Could ease handoffs but won’t ensure drivers receive or acknowledge route changes.</p><div class="detail"><strong>Origin:</strong> M2 UXR · guided handoff flow, estimated to save about 6.8 minutes per day.</div></article>
+    <article class="card" tabindex="0" role="button" aria-expanded="false"><div class="card-top"><div><div class="feature-id">B5 · Workflow clarity</div><div class="feature-name">Step Progress Indicator</div></div><span class="badge fill">Fill-In</span></div><p class="rationale">Clarifies workflow progress but doesn’t speed driver acknowledgment.</p><div class="detail"><strong>Origin:</strong> M3 Funnel · show users where they are in the dispatch workflow.</div></article>
+    <article class="card" tabindex="0" role="button" aria-expanded="false"><div class="card-top"><div><div class="feature-id">B7 · Dispatch insight</div><div class="feature-name">Contextual AI ETA Display</div></div><span class="badge fill">Fill-In</span></div><p class="rationale">Helps interpret ETAs, not confirm receipt of route changes.</p><div class="detail"><strong>Origin:</strong> M3 Adoption · surface predictive ETA inline; current adoption is 11%.</div></article>
+    <article class="card" tabindex="0" role="button" aria-expanded="false"><div class="card-top"><div><div class="feature-id">B9 · Compliance operations</div><div class="feature-name">Compliance Audit Trail Export</div></div><span class="badge fill">Fill-In</span></div><p class="rationale">Supports audits but not route-change acknowledgment.</p><div class="detail"><strong>Origin:</strong> Legal / CS · one-click PDF export for regulatory audits.</div></article>
+    <article class="card" tabindex="0" role="button" aria-expanded="false"><div class="card-top"><div><div class="feature-id">B10 · Coordinator enablement</div><div class="feature-name">In-App Coordinator Training</div></div><span class="badge fill">Fill-In</span></div><p class="rationale">Training won’t fix delayed notifications or provide acknowledgment confirmation.</p><div class="detail"><strong>Origin:</strong> CS · guided onboarding for new coordinators.</div></article>
+  </div><div class="empty">No cards match this filter.</div></div>
+</section>
+<section class="cut-section" aria-labelledby="cut-heading"><div class="cut-head"><div class="cut-title"><div class="cut-icon" aria-hidden="true">×</div><div><h2 id="cut-heading">Cut List</h2><p>Intentionally excluded from this roadmap to keep focus on the primary metric.</p></div></div><span class="count">3 cut</span></div><div class="cut-grid">
+  <article class="cut-card"><div class="cut-label">B2 · Time Sinker</div><div class="feature-name">Smart Daily Report Auto-Fill</div><p class="rationale">Automates reporting, which is unrelated to the primary metric.</p></article>
+  <article class="cut-card"><div class="cut-label">B4 · Time Sinker</div><div class="feature-name">Mobile-First Coordinator Dashboard</div><p class="rationale">May improve dispatcher access, but a broad dashboard is costly and doesn’t close the driver-confirmation loop.</p></article>
+  <article class="cut-card"><div class="cut-label">B8 · Time Sinker</div><div class="feature-name">Fleet Analytics Manager View</div><p class="rationale">Serves a different need and adds little to the dispatcher’s real-time acknowledgment goal.</p></article>
+</div></section>
+<footer class="footer"><span>ROUTELOGIC VELOCITY · Internal planning view</span><span>Click any feature card for additional detail · Use filters to focus a lane</span></footer>
+</main>
+<script>
+(function(){
+ const filters=document.querySelectorAll('[data-filter]');
+ const lanes=document.querySelectorAll('[data-lane]');
+ filters.forEach(btn=>btn.addEventListener('click',()=>{
+   const f=btn.dataset.filter;
+   filters.forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
+   lanes.forEach(l=>{const show=f==='all'||l.dataset.lane===f;l.style.display=show?'block':'none'});
+ }));
+ document.querySelectorAll('.card').forEach(card=>{
+   const toggle=()=>{const open=card.classList.toggle('expanded');card.setAttribute('aria-expanded',String(open))};
+   card.addEventListener('click',toggle);
+   card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle()}});
+ });
+})();
+</script>
+</body>
+</html>
